@@ -163,7 +163,7 @@ For moonrise/moonset and altitude/azimuth, yes (once — cached locally). For ph
 | Developer | lapnito.cz s.r.o. |
 | Facts checked on | 2026-12-22 |
 
-More: [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt)
+More: [GitLab mirror](https://gitlab.com/lapnitocorp/moon-phase-calendar-biodynamic-solunar) · [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt)
 
 ## Sources and further reading
 
